@@ -1,0 +1,16 @@
+{
+  "exp": 1798696959,
+  "feat": [
+    "aim"
+  ],
+  "hwid": "028577ff30aafc902df355ee11e6115f7b75c4542ad1167e2f2e51d08fb2baa4",
+  "iat": 1798092159,
+  "id": "63B5B763",
+  "kid": "k1",
+  "nonce": "vNAjcUPRVKmi7IDZ",
+  "param_ver": 12,
+  "serial": 1,
+  "sig": "sauZVKaHMrqiuuwIh0CCwr7kt7NJSBBAG0OC8jdf/hJjTRXBR2A45TYKCmMDjU1DX/zPZziIU/q/hJiVlv4jDg==",
+  "v": 1,
+  "wseed": "jKjUNbb8QMBQJ0fiAIUGpg=="
+}
